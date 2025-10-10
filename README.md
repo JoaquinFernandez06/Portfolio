@@ -1,5 +1,5 @@
 # My Programming Portfolio
-Hi there! My name is Joaquin Fernandez (github name: QuinoatheRaptor). Welcome to my portfolio of my proudest coding projects on github. I am currently a sophomore in college studying Computer Science at Benedictine College. My favorite projects to code are text-based games and simulations.
+Hi there! My name is Joaquin Fernandez. Welcome to my portfolio of my proudest coding projects on github. I am currently a sophomore in college studying Computer Science at Benedictine College. My favorite projects to code are text-based games and simulations.
 
 ## Java Projects
 Java is the first language I learned and the language I'm most comfortable with. All my most complex projects thus far have been done in Java.
