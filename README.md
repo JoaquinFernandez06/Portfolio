@@ -16,6 +16,14 @@ The Infinite Coin Flipper was my first personal C++ project, designed to run som
 #### [Monte Carlo War](https://github.com/QuinoatheRaptor/MonteCarloWar)
 Monte Carlo War was my first larger C++ project. It simulates a variation on the card game War that allows the players to bet a certain number of cards to win or lose during a war.
 
+## Python Projects
+
+Having learned Java first I generally prefer it to Python. However, I've found Python to be practical for smaller projects and want to improve my proficiency with it.
+
+#### [Elevator](https://github.com/JoaquinFernandez06/Elevator.git)
+
+Simple code to simulate the decision-making of an elevator as it tries to get everyone where they want to go.
+
 ## HTML/CSS/PHP Projects
 I don't use web design code very often right now. All the projects I've done with it so far have been for school. However I could see myself using it more in the future to design my own website for my games.
 #### [Calculator](https://github.com/QuinoatheRaptor/Calculator)
