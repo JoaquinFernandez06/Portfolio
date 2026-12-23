@@ -8,6 +8,10 @@ Every link below will take you to a new page with a link to the project's github
 
 Java is the first language I learned and the language I'm most comfortable with. All my most complex projects thus far have been done in Java.
 
+### [Soccer Simulator](https://github.com/JoaquinFernandez06/SoccerSimulator)
+
+A program that provides detailed simulation of a soccer match, providing play-by-play commentary, varied events, and stat tracking.
+
 ### [Tic Tac Toe Program](https://github.com/JoaquinFernandez06/TicTacToe)
 
 A simple program that simulates a game of Tic Tac Toe. The user can play against one of three difficulties of bots or another user.
